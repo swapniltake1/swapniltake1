@@ -95,21 +95,6 @@ A selection of hands-on projects demonstrating cloud data engineering, lakehouse
 
 ---
 
-## GitHub Snapshot
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=swapniltake1&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapniltake1&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Most used programming languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=swapniltake1&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <sub>Live metrics are provided by community-hosted GitHub README services and may occasionally be unavailable or rate-limited.</sub>
-</p>
-
 ---
 
 ## Technical Stack
