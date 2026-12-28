@@ -34,6 +34,10 @@ I enjoy solving practical engineering problems: making pipelines incremental and
 
 A selection of hands-on projects demonstrating cloud data engineering, lakehouse architecture, pipeline reliability, and AI integration.
 
+### Live repository signals
+
+[![BFSI RAG stars](https://img.shields.io/github/stars/swapniltake1/automated-lakehouse-rag-pipeline?style=flat-square&logo=github&label=BFSI%20RAG)](https://github.com/swapniltake1/automated-lakehouse-rag-pipeline) [![Banking stars](https://img.shields.io/github/stars/swapniltake1/Banking-Data-Engineering-Platform?style=flat-square&logo=github&label=Banking)](https://github.com/swapniltake1/Banking-Data-Engineering-Platform) [![CryptoStream stars](https://img.shields.io/github/stars/swapniltake1/CryptoStream-Real-Time-Market-Data-Engineering-Platform?style=flat-square&logo=github&label=CryptoStream)](https://github.com/swapniltake1/CryptoStream-Real-Time-Market-Data-Engineering-Platform) [![On-prem to ADLS stars](https://img.shields.io/github/stars/swapniltake1/on-prem-to-adls?style=flat-square&logo=github&label=On-prem%20to%20ADLS)](https://github.com/swapniltake1/on-prem-to-adls) [![Airline stars](https://img.shields.io/github/stars/swapniltake1/Airline-Data-Engineering-with-PySpark-DLT?style=flat-square&logo=github&label=Airline)](https://github.com/swapniltake1/Airline-Data-Engineering-with-PySpark-DLT) [![Mosaic AI Agent stars](https://img.shields.io/github/stars/swapniltake1/databricks-mosaic-ai-agent?style=flat-square&logo=github&label=Mosaic%20AI%20Agent)](https://github.com/swapniltake1/databricks-mosaic-ai-agent) [![Pipeline Intelligence stars](https://img.shields.io/github/stars/swapniltake1/DataPipelineIntelligence?style=flat-square&logo=github&label=Pipeline%20Intelligence)](https://github.com/swapniltake1/DataPipelineIntelligence) [![Azure Retail stars](https://img.shields.io/github/stars/swapniltake1/azure-retail-data-engineering?style=flat-square&logo=github&label=Azure%20Retail)](https://github.com/swapniltake1/azure-retail-data-engineering)
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -91,7 +95,39 @@ A selection of hands-on projects demonstrating cloud data engineering, lakehouse
 
 ---
 
+## GitHub Snapshot
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=swapniltake1&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapniltake1&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=swapniltake1&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <sub>Live metrics are provided by community-hosted GitHub README services and may occasionally be unavailable or rate-limited.</sub>
+</p>
+
+---
+
 ## Technical Stack
+
+### Core Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Delta_Lake-003366?style=flat-square&logo=delta&logoColor=white" alt="Delta Lake" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
+
 
 <table>
   <tr>
